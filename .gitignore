@@ -1,0 +1,16 @@
+# Arquivos pessoais e ferramentas locais que não devem ir para o GitHub
+.vscode/
+Antigrafity/
+Prompt do site da barbearia.pdf
+*.pdf
+
+# Sistema operacional e logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Dependências / variáveis locais (caso use no futuro)
+node_modules/
+.env
+.env.*

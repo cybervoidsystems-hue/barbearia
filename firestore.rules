@@ -1,0 +1,45 @@
+rules_version = '2';
+
+// =========================================================================
+//  REGRAS DE SEGURANÇA DO FIRESTORE
+// =========================================================================
+//  ★ E-mail autorizado do dono (deve ser igual a EMAIL_DO_DONO em config.js)
+//
+//  Como funciona:
+//  - Qualquer visitante pode apenas LER os dados públicos do site.
+//  - SOMENTE a conta Google autenticada com e-mail verificado do dono
+//    pode criar, alterar ou apagar serviços, fotos, horários e informações.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function ehDono() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email == 'felipecruzbarboza117@gmail.com';
+    }
+
+    // Serviços e cortes
+    match /servicos/{servicoId} {
+      allow read: if true;
+      allow create, update, delete: if ehDono();
+    }
+
+    // Galeria de fotos
+    match /galeria/{itemId} {
+      allow read: if true;
+      allow create, update, delete: if ehDono();
+    }
+
+    // Configurações gerais e horários
+    match /configuracoes/{docId} {
+      allow read: if true;
+      allow create, update, delete: if ehDono();
+    }
+
+    // Bloqueia qualquer outra coleção por padrão
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

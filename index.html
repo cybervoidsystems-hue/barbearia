@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbearia Nome Aqui — Corte, Barba e Tradição</title>
+  <meta
+    name="description"
+    content="Barbearia tradicional com olhar moderno. Confira nossos serviços, preços e horários de atendimento e fale conosco pelo WhatsApp."
+  />
+  <meta name="theme-color" content="#171513" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171513'/%3E%3Cg fill='none' stroke='%23b99450' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' transform='translate(4 4)'%3E%3Ccircle cx='6' cy='6' r='3'/%3E%3Ccircle cx='6' cy='18' r='3'/%3E%3Cline x1='20' y1='4' x2='8.12' y2='15.88'/%3E%3Cline x1='14.47' y1='14.48' x2='20' y2='20'/%3E%3Cline x1='8.12' y1='8.12' x2='12' y2='12'/%3E%3C/g%3E%3C/svg%3E"
+  />
+
+  <!-- Open Graph para prévia bonita no WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Barbearia Nome Aqui" />
+  <meta
+    property="og:description"
+    content="Serviços, preços e horários atualizados. Fale direto com a barbearia pelo WhatsApp."
+  />
+
+  <!-- Tipografia: Fraunces (serifada retrô forte) + DM Sans (limpa e legível) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- 1. Menu fixo no topo -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Voltar ao início">
+        <span class="brand__mark" data-icon="scissors"></span>
+        <span class="brand__name" data-brand-name>Barbearia Nome Aqui</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a class="site-nav__link" href="#servicos">Serviços</a>
+        <a class="site-nav__link" href="#horarios">Horários</a>
+        <a class="site-nav__link" href="#galeria">Galeria</a>
+        <a class="site-nav__link" href="#sobre">Sobre</a>
+        <a class="site-nav__link" href="#contato">Contato</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a
+          class="btn btn--primary btn--sm nav-wpp-btn"
+          data-whatsapp-link
+          href="#contato"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span data-icon="whatsapp"></span>
+          <span>WhatsApp</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span data-icon="menu"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu móvel compacto -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__top">
+      <div class="brand">
+        <span class="brand__mark" data-icon="scissors"></span>
+        <span class="brand__name" data-brand-name>Barbearia Nome Aqui</span>
+      </div>
+      <button type="button" class="nav-toggle" id="navClose" aria-label="Fechar menu">
+        <span data-icon="close"></span>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer__links" aria-label="Menu móvel">
+      <a class="mobile-drawer__link" href="#servicos">
+        <span>Serviços</span><span data-icon="arrowRight"></span>
+      </a>
+      <a class="mobile-drawer__link" href="#horarios">
+        <span>Horários</span><span data-icon="arrowRight"></span>
+      </a>
+      <a class="mobile-drawer__link" href="#galeria">
+        <span>Galeria</span><span data-icon="arrowRight"></span>
+      </a>
+      <a class="mobile-drawer__link" href="#sobre">
+        <span>Sobre</span><span data-icon="arrowRight"></span>
+      </a>
+      <a class="mobile-drawer__link" href="#contato">
+        <span>Contato</span><span data-icon="arrowRight"></span>
+      </a>
+    </nav>
+
+    <div class="mobile-drawer__footer">
+      <a
+        class="btn btn--primary btn--lg"
+        data-whatsapp-link
+        href="#contato"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span data-icon="whatsapp"></span>
+        <span>Falar no WhatsApp</span>
+      </a>
+      <p class="footer-tagline" data-brand-address></p>
+    </div>
+  </div>
+
+  <main id="conteudo-principal">
+    <!-- 2. Hero em tela cheia -->
+    <section class="hero" id="inicio" data-section="hero">
+      <div class="hero__bg" id="heroMedia"></div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__frame" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="hero__status-pill" id="heroStatusPill" aria-live="polite">
+            <span class="status-dot" id="heroStatusDot"></span>
+            <span id="heroStatusText">Consultando horário...</span>
+          </div>
+
+          <h1 class="hero__title" id="heroTitle">
+            Corte de respeito, sem pressa e sem erro.
+          </h1>
+
+          <p class="hero__subtitle" id="heroSubtitle">
+            Ofício clássico de barbearia, toalha quente e acabamento impecável no detalhe. Veja nossos serviços e chame no WhatsApp.
+          </p>
+
+          <div class="hero__actions">
+            <a
+              class="btn btn--primary btn--lg"
+              data-whatsapp-link
+              href="#contato"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-icon="whatsapp"></span>
+              <span>Chamar no WhatsApp</span>
+            </a>
+
+            <a class="btn btn--outline btn--lg" href="#servicos">
+              <span>Ver serviços e preços</span>
+              <span data-icon="arrowRight"></span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero__aside" aria-label="Selo da barbearia">
+          <div data-icon="barberPole"></div>
+          <div class="ornament-rule"><span class="ornament-rule__diamond"></span></div>
+          <span class="hero__aside-label" id="heroFoundedLabel">Desde 2018</span>
+          <p class="hero__aside-text" id="heroSlogan">Tradição no corte, precisão na navalha.</p>
+        </aside>
+      </div>
+
+      <a class="hero__scroll" href="#servicos" aria-label="Rolar para serviços">
+        <span>Rolar</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 3. Serviços e preços (seção clara em creme quente) -->
+    <section class="section section--cream" id="servicos" data-section="servicos">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Serviços &amp; Preços</span>
+          <h2 class="section-title">Cuidado <em>sob medida</em> para cada visita.</h2>
+          <p class="section-lead">
+            Valores transparentes, produtos selecionados e acabamento atento em cada detalhe. Escolha seu serviço e tire dúvidas direto pelo WhatsApp.
+          </p>
+        </div>
+
+        <div class="services-grid" id="servicesGrid" aria-live="polite"></div>
+
+        <div class="services-note" data-reveal>
+          <p>
+            <span data-icon="razor"></span>
+            <span>Dúvidas sobre estilo, combo ou disponibilidade hoje? Fale direto com a barbearia.</span>
+          </p>
+          <a
+            class="btn btn--outline-dark"
+            data-whatsapp-link
+            href="#contato"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span data-icon="whatsapp"></span>
+            <span>Conversar agora</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Horários de atendimento (marrom escuro tradicional) -->
+    <section class="section section--brown" id="horarios" data-section="horarios">
+      <div class="container">
+        <div class="hours-layout">
+          <div class="hours-intro" data-reveal>
+            <span class="eyebrow">Horários</span>
+            <h2 class="section-title">Quando as portas estão <em>abertas</em>.</h2>
+
+            <div class="status-card" id="hoursStatusCard" aria-live="polite">
+              <div class="status-card__top">
+                <span class="status-dot" id="hoursStatusDot"></span>
+                <span id="hoursStatusLabel">Calculando...</span>
+              </div>
+              <p class="status-card__detail" id="hoursStatusDetail"></p>
+            </div>
+
+            <p class="hours-note" id="hoursNote"></p>
+
+            <a
+              class="btn btn--primary"
+              data-whatsapp-link
+              href="#contato"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-icon="whatsapp"></span>
+              <span>Consultar movimento agora</span>
+            </a>
+          </div>
+
+          <div class="hours-board" data-reveal style="--reveal-delay: 120ms">
+            <ul class="hours-list" id="hoursList"></ul>
+            <div class="holidays-strip" id="holidaysStrip" hidden>
+              <span class="holidays-strip__title">Dias fechados e feriados</span>
+              <div class="holidays-strip__items" id="holidaysItems"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Galeria -->
+    <section class="section section--charcoal" id="galeria" data-section="galeria">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Galeria</span>
+          <h2 class="section-title">Cortes, barbas e <em>atmosfera</em> da casa.</h2>
+          <p class="section-lead">
+            Toque em qualquer imagem para ampliar. Os espaços reservados são atualizados com novas fotos direto pela equipe.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Sobre a barbearia (creme quente) -->
+    <section class="section section--cream" id="sobre" data-section="sobre">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media" data-reveal>
+            <div class="about-media__frame" id="aboutMedia"></div>
+            <div class="about-media__offset" aria-hidden="true"></div>
+            <div class="about-media__stamp">
+              <small>Tradição desde</small>
+              <strong id="aboutYear">2018</strong>
+            </div>
+          </div>
+
+          <div class="about-content" data-reveal style="--reveal-delay: 120ms">
+            <span class="eyebrow">Sobre a casa</span>
+            <h2 class="section-title" id="aboutTitle">
+              Um lugar feito para quem valoriza o bom corte.
+            </h2>
+
+            <div class="ornament-rule"><span class="ornament-rule__diamond"></span></div>
+
+            <p class="about-text" id="aboutText"></p>
+
+            <div class="about-pillars">
+              <div class="about-pillar">
+                <div class="about-pillar__icon" data-icon="scissors"></div>
+                <h3 class="about-pillar__title">Tesoura &amp; Técnica</h3>
+                <p class="about-pillar__desc">Acabamento respeitando o caimento natural do seu cabelo.</p>
+              </div>
+              <div class="about-pillar">
+                <div class="about-pillar__icon" data-icon="razor"></div>
+                <h3 class="about-pillar__title">Navalha Precisa</h3>
+                <p class="about-pillar__desc">Toalha quente e contorno limpo para pele confortável.</p>
+              </div>
+              <div class="about-pillar">
+                <div class="about-pillar__icon" data-icon="clock"></div>
+                <h3 class="about-pillar__title">Sem Pressa</h3>
+                <p class="about-pillar__desc">O tempo certo para você sair pronto e bem atendido.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Localização e contato -->
+    <section class="section section--charcoal" id="contato" data-section="contato">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Localização &amp; Contato</span>
+          <h2 class="section-title">Venha fazer sua <em>visita</em>.</h2>
+          <p class="section-lead">
+            Estamos prontos para receber você. Confira o endereço ou chame no WhatsApp para tirar qualquer dúvida.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card" data-reveal>
+            <div class="contact-details">
+              <div class="contact-row">
+                <span class="contact-row__icon" data-icon="mapPin"></span>
+                <div>
+                  <p class="contact-row__label">Endereço</p>
+                  <p class="contact-row__value" id="contactAddress"></p>
+                  <p class="contact-row__sub" id="contactCity"></p>
+                  <p class="contact-row__sub" id="contactReference"></p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row__icon" data-icon="whatsapp"></span>
+                <div>
+                  <p class="contact-row__label">WhatsApp</p>
+                  <p class="contact-row__value" id="contactPhone"></p>
+                  <p class="contact-row__sub">Resposta rápida durante o horário de atendimento.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                class="btn btn--primary btn--lg"
+                data-whatsapp-link
+                href="#contato"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span data-icon="whatsapp"></span>
+                <span>Falar no WhatsApp</span>
+              </a>
+
+              <div class="social-row" id="socialRow"></div>
+            </div>
+          </div>
+
+          <div class="map-frame" id="mapFrame" data-reveal style="--reveal-delay: 120ms">
+            <div class="map-frame__placeholder">Carregando mapa...</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Rodapé limpo -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand__mark" data-icon="scissors"></span>
+            <span class="brand__name" data-brand-name>Barbearia Nome Aqui</span>
+          </div>
+          <p class="footer-tagline" id="footerTagline">Tradição no corte, precisão na navalha.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Links do rodapé">
+          <a href="#inicio">Início</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#horarios">Horários</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear">2026</span> <span data-brand-name>Barbearia Nome Aqui</span>. Todos os direitos reservados.</p>
+        <p id="footerAddress"></p>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="./config.js"></script>
+  <script defer src="./app.js"></script>
+</body>
+</html>
